@@ -1,11 +1,14 @@
  PUT /newuser/oleg/123
+
  PUT /newuser/oleg1/1234
+
  PUT /newuser/oleg2/1235
 
-GET /readusers
+ GET /readusers
 
-POST /updateusers/oleg/134
-DELETE /deluser/oleg2
+ POST /updateusers/oleg/134
+
+ DELETE /deluser/oleg2
 
 RPC /rpc
  { "method":"new","name":"firstUser","score":"98"}
